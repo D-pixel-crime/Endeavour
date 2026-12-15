@@ -1,7 +1,9 @@
 # Binaries & logs
 .bin/
+bin/
 .logs/
 *.log
+.run/
 
 # Environment files
 **/.env
@@ -13,3 +15,5 @@ interview.md
 failure_scenarios.md
 ans.md
 
+# Agent Docs
+docs/
